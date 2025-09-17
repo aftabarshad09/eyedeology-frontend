@@ -1,0 +1,28 @@
+.toast-container {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 9999;
+}
+
+.toast {
+  background: #111;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  font-size: 0.95rem;
+  opacity: 0.95;
+  transform: translateY(0);
+  animation: slideIn 250ms ease;
+}
+.toast.info { background: #2b2d42; }
+.toast.success { background: #0e8a00; }
+
+@keyframes slideIn {
+  from { transform: translateY(-8px); opacity: 0; }
+  to   { transform: translateY(0); opacity: 0.95; }
+}

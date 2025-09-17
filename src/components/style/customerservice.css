@@ -1,0 +1,281 @@
+/* customerservice.css */
+.cs-container {
+  max-width: 1200px;
+  margin: 50px auto 0 auto;
+  padding: 40px 20px;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: #2c3e50;
+}
+
+.cs-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.cs-header h1 {
+  font-family: 'Knewave', cursive;
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #56d9eb 0%, #e78a9f 50%, #f6c90e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.cs-subtitle {
+  font-size: 1.2rem;
+  color: #6b7280;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Services Grid */
+.cs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin-bottom: 60px;
+}
+
+.cs-card {
+  display: block;
+  background: #fff;
+  border-radius: 15px;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  border-left: 4px solid #56d9eb;
+  overflow: hidden;
+}
+
+.cs-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  border-left-color: #e78a9f;
+}
+
+.cs-card-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 25px;
+  position: relative;
+}
+
+.cs-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #56d9eb 0%, #e78a9f 100%);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.cs-card:hover .cs-icon {
+  transform: scale(1.1);
+}
+
+.cs-info {
+  flex: 1;
+}
+
+.cs-info h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #2c3e50;
+  font-family: 'Knewave', cursive;
+}
+
+.cs-info p {
+  font-size: 0.95rem;
+  color: #6b7280;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.cs-arrow {
+  color: #56d9eb;
+  font-size: 1.1rem;
+  transition: transform 0.3s ease;
+}
+
+.cs-card:hover .cs-arrow {
+  transform: translateX(5px);
+  color: #e78a9f;
+}
+
+/* Support Section */
+.cs-support-section {
+  margin-top: 40px;
+}
+
+.support-card {
+  background: linear-gradient(135deg, #56d9eb 0%, #e78a9f 100%);
+  color: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.support-icon {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.support-content h3 {
+  font-family: 'Knewave', cursive;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.support-content p {
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.support-contacts {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.support-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 25px;
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.support-link:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .cs-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .cs-container {
+    padding: 30px 15px;
+    margin-top: 30px;
+  }
+  
+  .cs-header h1 {
+    font-size: 2.2rem;
+  }
+  
+  .cs-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .cs-card-content {
+    padding: 20px;
+    gap: 15px;
+  }
+  
+  .cs-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 1.3rem;
+  }
+  
+  .support-card {
+    padding: 30px 20px;
+  }
+  
+  .support-contacts {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .support-link {
+    width: 100%;
+    max-width: 250px;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .cs-header h1 {
+    font-size: 2rem;
+  }
+  
+  .cs-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .cs-card-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+  
+  .cs-info h3 {
+    font-size: 1.2rem;
+  }
+  
+  .support-content h3 {
+    font-size: 1.5rem;
+  }
+  
+  .support-content p {
+    font-size: 1rem;
+  }
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cs-card {
+  animation: fadeInUp 0.6s ease;
+}
+
+.cs-card:nth-child(1) { animation-delay: 0.1s; }
+.cs-card:nth-child(2) { animation-delay: 0.2s; }
+.cs-card:nth-child(3) { animation-delay: 0.3s; }
+.cs-card:nth-child(4) { animation-delay: 0.4s; }
+.cs-card:nth-child(5) { animation-delay: 0.5s; }
+.cs-card:nth-child(6) { animation-delay: 0.6s; }
+.cs-card:nth-child(7) { animation-delay: 0.7s; }
+.cs-card:nth-child(8) { animation-delay: 0.8s; }
+
+.support-card {
+  animation: fadeInUp 0.8s ease 0.9s both;
+}

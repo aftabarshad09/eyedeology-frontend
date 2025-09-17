@@ -1,0 +1,217 @@
+/* Overlay + Panel */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+  display: none;
+  z-index: 9990;
+}
+.overlay.show { display: block; }
+
+.panel {
+  position: absolute;
+  top: 0; right: 0;
+  width: min(950px, 100%);
+  height: 100%;
+  background: #fff;
+  box-shadow: -10px 0 30px rgba(0,0,0,.25);
+  animation: slideIn .25s ease;
+  display: flex;
+  flex-direction: column;
+  border-left: 4px solid #f97316; /* orange accent */
+}
+@keyframes slideIn {
+  from { transform: translateX(40px); opacity: .95; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #eee;
+  background: #fff7ed; /* subtle warm bg */
+}
+.panel-header h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #f97316;
+}
+.close-btn {
+  background: transparent;
+  border: 0;
+  font-size: 1.3rem;
+  cursor: pointer;
+  color: #444;
+  transition: color .2s;
+}
+.close-btn:hover { color: #f97316; }
+
+.panel-content {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 18px;
+  padding: 18px;
+}
+@media (max-width: 900px) {
+  .panel-content { grid-template-columns: 1fr; }
+}
+
+/* LEFT SIDE: Scrollable */
+.panel-left {
+  overflow-y: auto;
+  padding-right: 8px;
+  max-height: calc(100% - 60px); /* allows scrolling if content exceeds panel height */
+}
+.panel-left::-webkit-scrollbar {
+  width: 8px;
+}
+.panel-left::-webkit-scrollbar-thumb {
+  background: #fbbf24;
+  border-radius: 4px;
+}
+.panel-left::-webkit-scrollbar-thumb:hover {
+  background: #f97316;
+}
+
+.empty {
+  color: #666;
+  padding: 24px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.line-item {
+  display: grid;
+  grid-template-columns: 96px 1fr auto;
+  gap: 12px;
+  padding: 14px;
+  border: 1px solid #f3f4f6;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  align-items: center;
+  transition: box-shadow .2s, transform .2s;
+}
+.line-item:hover {
+  box-shadow: 0 4px 10px rgba(0,0,0,.08);
+  transform: translateY(-2px);
+}
+.line-item img {
+  width: 96px; height: 96px;
+  object-fit: cover;
+  border-radius: 12px;
+  background:#fef2f2;
+}
+
+.li-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.li-title {
+  font-weight: 700;
+  font-size: .95rem;
+}
+.li-meta {
+  color: #f97316;
+  font-weight: 600;
+  font-size: .9rem;
+}
+.qty {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.qty button {
+  width: 28px; height: 28px;
+  border-radius: 7px;
+  border: 0;
+  background: #f97316;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background .2s;
+}
+.qty button:hover { background: #ea580c; }
+
+.li-actions { text-align: right; }
+.li-sub {
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-size: .95rem;
+}
+.remove {
+  background: transparent;
+  border: 0;
+  color: #dc2626;
+  cursor: pointer;
+  font-weight: 600;
+  transition: color .2s;
+}
+.remove:hover { color: #b91c1c; }
+
+.to-cart {
+  border: 0;
+  background: #f97316;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: fit-content;
+  font-weight: 600;
+  transition: background .2s;
+}
+.to-cart:hover { background: #ea580c; }
+
+/* RIGHT SIDE: Summary */
+.panel-right {
+  border-left: 1px solid #f0f0f0;
+  padding-left: 12px;
+  overflow-y: auto;
+  max-height: calc(100% - 60px); /* sticky scrollable if content is long */
+}
+.summary {
+  position: sticky;
+  top: 12px;
+  border: 1px solid #f3f4f6;
+  border-radius: 16px;
+  padding: 18px;
+  background: #fff7ed;
+  box-shadow: 0 3px 6px rgba(0,0,0,.06);
+}
+.summary h4 {
+  margin-top: 0;
+  color: #f97316;
+  font-weight: 700;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+  font-size: .95rem;
+}
+.row.total {
+  font-weight: 800;
+  font-size: 1.05rem;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 10px;
+  color: #111827;
+}
+
+.checkout {
+  margin-top: 14px;
+  width: 100%;
+  border: 0;
+  padding: 14px;
+  border-radius: 12px;
+  color: #fff;
+  background: #f97316;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: background .2s;
+}
+.checkout:hover { background: #ea580c; }

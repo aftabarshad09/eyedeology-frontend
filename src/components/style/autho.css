@@ -1,0 +1,217 @@
+/* signin.css - Updated for Eyedeology */
+.auth-containers {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #f8f9fa;
+  padding: 20px;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  animation: fadeIn 0.7s ease;
+}
+
+.auth-forms {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-left: 4px solid #e78a9f;
+}
+
+.auth-forms h2 {
+  text-align: center;
+  font-family: 'Knewave', cursive;
+  font-size: 2.5rem;
+  background: linear-gradient(135deg, #56d9eb 0%, #e78a9f 50%, #f6c90e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 10px;
+}
+
+.auth-error {
+  color: #e78a9f;
+  text-align: center;
+  margin-bottom: 5px;
+  font-weight: 500;
+  padding: 10px;
+  background: rgba(231, 138, 159, 0.1);
+  border-radius: 8px;
+}
+
+.auth-forms input {
+  width: 100%;
+  padding: 14px 15px;
+  border-radius: 10px;
+  border: 2px solid #5e5d5d;
+  background: #f8f9fa;
+  color: #2c3e50;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  font-size: 1rem;
+}
+
+.auth-forms input:focus {
+  outline: none;
+  border-color: #56d9eb;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(86, 217, 235, 0.1);
+}
+
+.auth-forms input::placeholder {
+  color: #9ca3af;
+}
+
+.auth-forms button {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #56d9eb 0%, #e78a9f 100%);
+  color: #fff;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+
+.auth-forms button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(86, 217, 235, 0.3);
+}
+
+.auth-forms button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.auth-linkss {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  width: 100%;
+  max-width: 450px;
+  font-size: 0.95rem;
+}
+
+.auth-link {
+  color: #2e2e2e;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+  color: #e78a9f;
+}
+
+.dividers {
+  display: flex;
+  align-items: center;
+  margin: 25px 0;
+  width: 100%;
+  max-width: 450px;
+  color: #6b7280;
+}
+
+.dividers::before,
+.dividers::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid #e5e7eb;
+}
+
+.dividers span {
+  margin: 0 10px;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
+
+.google-btns {
+  width: 100%;
+  max-width: 450px;
+  padding: 14px;
+  background: #fff;
+  color: #2c3e50;
+  font-weight: 600;
+  border-radius: 10px;
+  border: 2px solid #e5e7eb;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.google-btns:hover {
+  border-color: #56d9eb;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.google-icon {
+  margin-right: 10px;
+  color: #ea4335;
+  font-size: 1.2rem;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(-20px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .auth-containers {
+    padding: 15px;
+  }
+  
+  .auth-forms {
+    padding: 30px 20px;
+  }
+  
+  .auth-forms h2 {
+    font-size: 2rem;
+  }
+  
+  .auth-linkss {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-forms h2 {
+    font-size: 1.8rem;
+  }
+  
+  .auth-forms input {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+  
+  .auth-forms button {
+    padding: 14px;
+    font-size: 1rem;
+  }
+  
+  .google-btns {
+    padding: 12px;
+    font-size: 0.95rem;
+  }
+}

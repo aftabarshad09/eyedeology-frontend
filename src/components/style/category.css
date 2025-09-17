@@ -1,0 +1,122 @@
+.categories-section {
+  padding: 60px 0px 0px 0px;
+  background-color: #fff;
+}
+
+.container {
+
+  margin: 0 auto;
+}
+
+.section-title {
+  text-align: center;
+  font-family: 'Knewave', Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 70px;
+  color: #2d2b3a;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.category-card {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.category-image {
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.5s ease;
+}
+
+.category-card:hover .category-image {
+  transform: scale(1.05);
+}
+
+.women-image {
+  background-image: url('../images/WOMEN.jpg');
+}
+
+.men-image {
+  background-image: url('../images/MENN.jpg');
+}
+
+.teens-image {
+  background-image: url('../images/TEENN.jpg');
+}
+
+.kids-image {
+  background-image: url('../images/KIDS.jpg');
+  background-position: top;
+
+}
+
+.category-link {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+  color: white;
+  text-decoration: none;
+  font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  font-size: 22px;
+
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: background-color 0.3s ease;
+  text-align: center;
+}
+
+.category-link:hover {
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.marquee-container {
+  background: #ffffff;
+  color: white;
+  padding: 20px 0;
+  margin: 30px 0;
+}
+
+.marquee-line {
+  font-size: 38px;
+  font-weight: 400;
+  color: black;
+   font-family: 'Nothing You Could Do', Arial, sans-serif;
+  text-transform:capitalize;
+  padding: 25px 0;
+  border-bottom: 1px solid  rgb(48, 47, 47);
+}
+
+/* Responsive design */
+@media (max-width: 992px) {
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .category-card {
+    height: 300px;
+  }
+  
+  .section-title {
+    font-size: 24px;
+  }
+}
